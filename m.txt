@@ -1,2 +1,6 @@
 keejkroerjk ere
+<<<<<<< HEAD
 mene
+=======
+mene ellelle
+>>>>>>> origin/main
